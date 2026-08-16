@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><center>
+  <title>Notes Saver</title>
+  <style>
+    body { font-family: Arial; width: 250px; padding: 10px; }
+    input, textarea { width: 100%; margin-top: 5px; padding: 6px; }
+    button { width: 100%; margin-top: 8px; padding: 7px; background: blue; color: white; border: none; }
+    .item { background: #f2f2f2; padding: 5px; margin-top: 6px; border-radius: 5px; }
+
+  </style>
+</head>
+<body>
+
+  <h3>Save Note / URL</h3>
+  <input type="text" id="title" placeholder="Title">
+  <input type="text" id="url" placeholder="Note or URL">
+  <input type="text" id="date" placeholder="date">
+  <button id="saveBtn">Save</button>
+
+  <h3>Saved</h3>
+  <div id="notes"></div>
+</center>
+  <script src="popup.js"></script>
+</body>
+</html>

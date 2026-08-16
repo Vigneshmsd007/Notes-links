@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Notes & Links Saver",
+  "version": "1.0",
+  "description": "Save important notes and URLs and view them anytime.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Notes Saver"
+  }
+}
